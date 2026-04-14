@@ -1,0 +1,36 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Node / Vue
+node_modules/
+ui/node_modules/
+ui/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments and env files
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Build and misc
+build/
+dist/
+*.egg-info/
+pip-log.txt
